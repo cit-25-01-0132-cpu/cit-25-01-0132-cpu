@@ -31,14 +31,16 @@
 
 ### 💻 Languages & Tools
 
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Baby%20Blue-ADD8E6?style=for-the-badge&logo=python&logoColor=36465D" />
-  <img src="https://img.shields.io/badge/Java-Lavender-C8B6E2?style=for-the-badge&logo=openjdk&logoColor=36465D" />
-  <img src="https://img.shields.io/badge/HTML-White-F5F5F5?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/JavaScript-Baby%20Blue-ADD8E6?style=for-the-badge&logo=javascript&logoColor=36465D" />
-  <img src="https://img.shields.io/badge/Git-Lavender-C8B6E2?style=for-the-badge&logo=git&logoColor=36465D" />
-  <img src="https://img.shields.io/badge/GitHub-White-F5F5F5?style=for-the-badge&logo=github&logoColor=36465D" />
+  <img src="https://img.shields.io/badge/Python-ADD8E6?style=for-the-badge&logo=python&logoColor=36465D" />
+  <img src="https://img.shields.io/badge/Java-C8B6E2?style=for-the-badge&logo=openjdk&logoColor=36465D" />
+  <img src="https://img.shields.io/badge/HTML-F5F5F5?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/JavaScript-ADD8E6?style=for-the-badge&logo=javascript&logoColor=36465D" />
+  <img src="https://img.shields.io/badge/Git-C8B6E2?style=for-the-badge&logo=git&logoColor=36465D" />
+  <img src="https://img.shields.io/badge/GitHub-F5F5F5?style=for-the-badge&logo=github&logoColor=36465D" />
 </p>
+
 
 
 
